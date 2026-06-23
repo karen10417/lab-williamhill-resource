@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+  <title>MK体育 · 再次访问 · 持续关注</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background-color: #fafafa;
+      color: #1e2a2f;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrap {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 3rem;
+    }
+
+    /* hero 区 */
+    .hero {
+      padding: 3rem 0 2.5rem;
+      border-bottom: 1px solid #e9edef;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 450;
+      letter-spacing: -0.02em;
+      color: #121c20;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero .sub {
+      font-size: 1.1rem;
+      color: #3f4f56;
+      max-width: 36em;
+    }
+
+    /* 分区卡片 */
+    section {
+      padding: 2.2rem 0;
+      border-bottom: 1px solid #e9edef;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 550;
+      color: #1f2b30;
+      letter-spacing: 0.01em;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .section-title::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 1.1rem;
+      background: #318b9c;
+      border-radius: 2px;
+    }
+
+    .card-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 1.2rem 1.4rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02), 0 1px 2px rgba(0, 0, 0, 0.03);
+      transition: box-shadow 0.15s;
+    }
+
+    .card p {
+      font-size: 0.96rem;
+      color: #2c3b42;
+    }
+
+    .card strong {
+      color: #1b515d;
+      font-weight: 500;
+    }
+
+    /* 说明区 */
+    .explain-text {
+      background: #f4f7f8;
+      padding: 1.6rem 1.8rem;
+      border-radius: 14px;
+      margin: 0.6rem 0 0.8rem;
+    }
+
+    .explain-text p {
+      margin-bottom: 1em;
+    }
+
+    .explain-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* FAQ 摘要 */
+    .faq-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+    }
+
+    .faq-item {
+      padding: 0.1rem 0;
+    }
+
+    .faq-q {
+      font-weight: 500;
+      color: #1f2e34;
+      margin-bottom: 0.25rem;
+      font-size: 1rem;
+    }
+
+    .faq-a {
+      color: #3f535c;
+      font-size: 0.94rem;
+      padding-left: 0.2rem;
+    }
+
+    /* 底部 */
+    .footer-links {
+      margin-top: 2.8rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e2e8ea;
+      font-size: 0.9rem;
+      color: #577079;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.8rem;
+    }
+
+    .footer-links a,
+    .inline-link {
+      color: #1c6d7c;
+      text-decoration: none;
+      font-weight: 450;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.1s;
+    }
+
+    .footer-links a:hover,
+    .inline-link:hover {
+      border-bottom-color: #1c6d7c;
+    }
+
+    .footer-links .tag {
+      color: #6b838d;
+      font-size: 0.85rem;
+    }
+
+    /* 响应式 */
+    @media (max-width: 480px) {
+      .page-wrap {
+        padding: 1.8rem 1rem 2.5rem;
+      }
+
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+
+      .hero .sub {
+        font-size: 1rem;
+      }
+
+      .card {
+        padding: 1rem 1.1rem;
+      }
+
+      .explain-text {
+        padding: 1.2rem 1.2rem;
+      }
+
+      .footer-links {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .hero h1 {
+        font-size: 2.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <!-- hero -->
+    <div class="hero">
+      <h1>再次回到这里<br>继续关注 MK体育</h1>
+      <div class="sub">
+        一个值得收藏、反复访问的信息站点 —— 内容保持更新，结构清晰直接。
+      </div>
+    </div>
+
+    <!-- 优势区：为什么再次回来 -->
+    <section>
+      <div class="section-title">为什么选择再次访问</div>
+      <div class="card-grid">
+        <div class="card">
+          <p><strong>稳定的访问体验</strong> · 页面结构轻量，加载迅速，无论使用移动网络还是 Wi‑Fi 都能顺畅打开。你不需要每次都重新查找，直接回到这里即可。</p>
+        </div>
+        <div class="card">
+          <p><strong>内容持续调整</strong> · <a href="https://mobile-web-mksports.com" class="inline-link">MK体育</a> 的信息版块会根据阶段变化做更新，避免长期停滞。收藏后再次访问，你会看到新的补充说明和整理。</p>
+        </div>
+        <div class="card">
+          <p><strong>不打扰、不诱导</strong> · 没有弹窗，没有夸大引导。页面只呈现真实可读的信息，适合反复翻阅和查找。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 说明区：从收藏与关注的角度 -->
+    <section>
+      <div class="section-title">关于收藏与持续关注</div>
+      <div class="explain-text">
+        <p>如果你觉得当前页面有帮助，可以考虑将它加入浏览器书签。下次想了解相关动态时，不必重新搜索，直接打开收藏夹就能找到。</p>
+        <p>关注一个站点，不一定需要注册或订阅。定期回来看看，就能掌握大致动向。我们建议你每过一两周重新访问一次，页面内容会做阶段性整理。</p>
+        <p><strong>小提示：</strong> 如果你习惯使用手机浏览，可以把 MK体育 添加到主屏幕（iOS Safari 或 Android Chrome 均支持）。这样它就像一个小应用，随时可以打开。</p>
+      </div>
+    </section>
+
+    <!-- FAQ 摘要 -->
+    <section>
+      <div class="section-title">常见问题 · 摘要</div>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <div class="faq-q">多久更新一次？</div>
+          <div class="faq-a">没有固定周期，但会阶段性调整页面结构和补充说明。建议你间隔一到三周回来看看。</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">页面内容和之前比有变化吗？</div>
+          <div class="faq-a">每次重新访问时，你可能会发现章节顺序、表述或视觉细节不同。这不是错误，而是刻意调整，保持阅读新鲜感。</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">是否需要在其他平台关注？</div>
+          <div class="faq-a">不需要。直接通过浏览器访问该站点即可。收藏当前页面是最直接的方式。</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">页面加载很慢怎么办？</div>
+          <div class="faq-a">检查网络连接，或尝试刷新一次。该站点本身设计偏轻量，正常情况下应在几秒内完成加载。</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 底部链接 -->
+    <div class="footer-links">
+      <span>
+        <a href="https://mobile-web-mksports.com">MK体育</a>
+        <span class="tag">· 收藏 · 持续关注</span>
+      </span>
+      <span class="tag">内容保持独立整理</span>
+    </div>
+  </div>
+</body>
+</html>
